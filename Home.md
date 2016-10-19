@@ -1,1 +1,3 @@
-Welcome to the stereoscopic-vision wiki!
+[Weekly Updates](https://github.com/MillerJL/stereoscopic-vision/wiki/Weekly-Updates)
+
+
