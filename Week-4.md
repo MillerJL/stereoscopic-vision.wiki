@@ -18,7 +18,7 @@
 ### Accomplishments:
 * Met with Kevin virtually and talked about requirements doc
 * Met with Kirsten to go over problem statement and got feedback on how to change it
-Worked on modifying problem definition
+* Worked on modifying problem definition
 
 ### Problems
 * No problems
