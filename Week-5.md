@@ -10,3 +10,15 @@
 ### Plans for next week
 * Finish final draft of requirements document
 * Possibly start on Tech document
+
+## John
+### Accomplishments: 
+* Completed final revisions on problem statement, got it signed and turned in
+* Completed an initial draft of the requirements document and turned it in
+
+### Problems
+* This week was very busy for all group members making it difficult to work on the requirements document together
+* It was difficult to understand some of the sections in the requirements document
+
+### Plans for next week
+* Improve requirements document
