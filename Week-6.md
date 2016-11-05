@@ -24,3 +24,15 @@ Begin the design document.
 ### Plans for next week
 * Start Design Doc
 * Start Tech Review Doc
+
+## John
+### Accomplishments: 
+* Found group name
+* Turned in potential copy of requirements document, need feedback and signatures from client
+
+### Problems
+* Requirements doc has been confusing to form. We think we have a decent understanding of what we're supposed to do, but don't have a full grasp on whether or not we're doing it correctly.
+
+### Plans for next week
+* Begin work on Design Document
+* Make some modifications to Requirements Document
