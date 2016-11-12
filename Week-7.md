@@ -24,3 +24,12 @@ Plans for Next Week:
 ### Plans for next week
 * Finish Tech document and turn it in. 
 * Start on Design Doc
+
+## John
+### Accomplishments: 
+* Completed requirements document
+* Submitted signed requirements document 
+* Came up with initial list of 9 tasks for Tech Review
+
+### Plans for next week
+* Complete Tech Review
