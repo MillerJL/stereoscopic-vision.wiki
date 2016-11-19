@@ -23,3 +23,15 @@
 
 ### Plans for next week:
 * Work on design document
+
+## John
+### Accomplishments: 
+* Completed Tech Review
+* Created initial template for Design Document pushed it to github
+
+### Problems
+* Missed client meeting on Moday
+
+### Plans for next week
+* Put more work into design document
+* _Hopefully_ get to look at the video files and figure out how to decode metadata
