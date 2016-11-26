@@ -4,3 +4,4 @@
 [Week 6](https://github.com/MillerJL/stereoscopic-vision/wiki/Week-6) <br />
 [Week 7](https://github.com/MillerJL/stereoscopic-vision/wiki/Week-7) <br />
 [Week 8](https://github.com/MillerJL/stereoscopic-vision/wiki/Week-8) <br />
+[Week 9](https://github.com/MillerJL/stereoscopic-vision/wiki/Week-9) <br />
