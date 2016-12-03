@@ -21,3 +21,14 @@ Finish up the term, Make sure everything is where it needs to be before break.
 
 ## Plans for next week:
 * Finish progress report and presentation on Saturday
+
+### John Miller
+## Accomplishments
+* Completed Design Document
+
+## Problems:
+* Late blog post
+
+## Plans for next week:
+* Meet with team Saturday to complete progress report
+* Don't fail finals
