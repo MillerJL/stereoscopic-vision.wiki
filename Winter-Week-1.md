@@ -1,1 +1,11 @@
-Erin: 
+## Erin
+### Accomplishments: 
+* Over winter break I looked into using OpenCV for stabilizing and cropping the videos. I found some code that has worked for other people, but isn't working for me yet. It compiles, but gets stuck on one line of code. This is the link to the code: http://nghiaho.com/uploads/code/videostab.cpp. 
+
+### Problems
+* Our group was not able to meet in person over the break or this week. 
+
+### Plans for next week
+* Meet up at 10:00 on Tuesday to discuss our meeting with Kevin and what progress we are going to show him.
+* Meet with Kevin at 10:30 on Tuesday. Probably send Vee and email with an update since there is no school on Monday. 
+* Work on getting the stabilization code to work. Possibly go see a professor that works with OpenCV a lot that Prof Bailey suggested to me. 
