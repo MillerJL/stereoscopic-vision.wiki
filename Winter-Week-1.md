@@ -24,7 +24,7 @@
 * Email Vee
 * Continue implementation
 
-## Sam Schultz
+## John Miller
 ### Accomplishments
 * Read and watched videos about React Native and completed a course on javascript
 
