@@ -23,3 +23,15 @@
 * Meet with Kevin
 * Email Vee
 * Continue implementation
+
+## Sam Schultz
+### Accomplishments
+* Read and watched videos about React Native and completed a course on javascript
+
+### Problems
+* Didn't accomplish as much as I wanted to over the break
+
+### Plans for Next Week
+* Begin meetings with Kevin
+* Email Vee (in place of TA meeting)
+* Meet with group and come up with some kind of schedule or timeline to help keep us on track
