@@ -1,1 +1,3 @@
 [Week 1](https://github.com/MillerJL/stereoscopic-vision/wiki/Winter-Week-1)<br />
+
+[Week 2](https://github.com/MillerJL/stereoscopic-vision/wiki/Winter-Week-2)<br />
