@@ -24,3 +24,11 @@
 * Start Mobile file IO
 * Meet with Vee
 * Meet with Kevin
+
+## John Miller
+### Problems
+* Didn't create timeline for project
+
+### Plans for next week
+* First TA meeting for the term
+* First client meeting for the term
