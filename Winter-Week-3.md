@@ -1,11 +1,11 @@
 ## Erin
 ### Accomplishments: 
-* Still trying to get stabilization code to work. 
+* Still trying to get stabilization code to work. Got opencv to work on my computer though!
 
 ### Problems
-* Having trouble getting opencv to work on visual studio
+* Had trouble getting opencv to work on visual studio
 
 ### Plans for next week
 * Get pc from Kevin up and running in the capstone lab so we can all develop in the same space
-* Hopefully have opencv working on my computer 
+* Get Stabilization code working
 * Work on parsing BLOB file
