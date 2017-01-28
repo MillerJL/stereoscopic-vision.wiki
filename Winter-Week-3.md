@@ -24,3 +24,16 @@
 * Update SBS Code completely.
 * Get pc in the lab at kelley.
 * Group Dev time on monday.
+
+
+## John Miller
+### Accomplishments: 
+* Worked through several possible solutions for decoding .FIT file
+* Continued application development
+
+### Problems
+* Had a ton of trouble with most solutions for decoding .FIT file
+
+### Plans for next week
+* Find solution for .FIT files
+* Meet with group on Monday to work together
