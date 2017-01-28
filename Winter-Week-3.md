@@ -9,3 +9,18 @@
 * Get pc from Kevin up and running in the capstone lab so we can all develop in the same space
 * Get Stabilization code working
 * Work on parsing BLOB file
+
+
+## Sam Schultz
+### Accomplishments: 
+* Successfully read in video files in openCV.
+* Started updating SBS openCV code. 
+* Got PC to develop on
+
+### Problems
+* Need to update SBS code.
+
+### Plans for next week
+* Update SBS Code completely.
+* Get pc in the lab at kelley.
+* Group Dev time on monday.
