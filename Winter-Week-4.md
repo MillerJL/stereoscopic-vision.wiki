@@ -11,7 +11,7 @@
 * Get OneNote page set up
 * Make changes to some documents
 
-## Erin
+## John
 ### Accomplishments: 
 * Finished setting up dev environment for android application
 * Continued development of android application
