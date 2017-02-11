@@ -9,3 +9,17 @@
 * OneNote page
 * Progress report and video
 * Write video from images
+
+
+## Sam
+### Accomplishments: 
+* Worked on the Blob parser
+
+### Problems
+* Blob parser sdk is very complicated. Need to setup config file properly.
+
+### Plans for next week
+* OneNote page
+* Progress report and video
+* Write video from images
+* Work on config file
