@@ -19,3 +19,13 @@
 * Validation program
 * Get Erins video writing code to work with my code
 * refactor Video creation code
+
+## John Miller
+### Accomplishments: 
+* Worked on Desktop App
+
+### Problems
+* School obligations took up most of my week
+
+### Plans for next week
+* Continue working on Desktop App
