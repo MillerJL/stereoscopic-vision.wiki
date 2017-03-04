@@ -23,3 +23,15 @@
 * Get Blob to text file
 * figure out how we are going to power the osvr
 * Merge my code with Erins
+
+## John
+### Accomplishments: 
+* Cleaned up github repo
+* Made changes to upload page of desktop application
+
+### Problems
+* Midterm and school work made finding time for development difficult
+
+### Plans for next week
+* Continue development of app
+* Start testing group mates code in app
