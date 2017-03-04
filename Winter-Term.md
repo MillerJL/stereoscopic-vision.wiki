@@ -11,3 +11,5 @@
 [Week 6](https://github.com/MillerJL/stereoscopic-vision/wiki/Winter-Week-6)<br />
 
 [Week 7](https://github.com/MillerJL/stereoscopic-vision/wiki/Winter-Week-7)<br />
+
+[Week 8](https://github.com/MillerJL/stereoscopic-vision/wiki/Winter-Week-8)<br />
