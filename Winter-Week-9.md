@@ -8,3 +8,14 @@
 
 ### Plans for next week
 * Work on progress report and frame correlation
+
+## Sam Schultz
+### Accomplishments: 
+* Created DLL with FFMPEG code
+* Got the blob parsed to file.
+
+### Problems
+* No problems
+
+### Plans for next week
+* Work on progress report and frame correlation/Blob file parsing
