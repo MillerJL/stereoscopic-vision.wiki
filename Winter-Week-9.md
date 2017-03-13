@@ -19,3 +19,12 @@
 
 ### Plans for next week
 * Work on progress report and frame correlation/Blob file parsing
+
+## John Miller
+### Accomplishments: 
+* Started working on integrating c++ code with application
+* Found a lightweight database that can be used for desktop application
+
+### Plans for next week
+* Work on progress report
+
