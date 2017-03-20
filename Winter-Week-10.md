@@ -7,3 +7,16 @@
 
 ### Plans for next week
 * Finish progress report and video
+
+## John
+### Accomplishments: 
+* Finished poster draft
+* Used node-ffi in electron app to run some basic c++ code
+
+### Problems
+* None
+
+### Plans for next week
+* Complete progress report
+* Complete video report
+* Make progress combining all code together
