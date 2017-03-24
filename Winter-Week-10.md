@@ -8,6 +8,16 @@
 ### Plans for next week
 * Finish progress report and video
 
+## Sam Schultz
+### Accomplishments: 
+* Finished poster draft
+
+### Problems
+* Was very busy with other classes, didn't have time to start frame correlation
+
+### Plans for next week
+* Finish progress report and video
+
 ## John
 ### Accomplishments: 
 * Finished poster draft
