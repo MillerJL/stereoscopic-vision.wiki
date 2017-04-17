@@ -1,18 +1,18 @@
-Sam 
-Accomplishments:
+# Sam 
+## Accomplishments:
 -Met with gorup and Vee
 -Know what we need to do from here on out
 
-Problems:
+## Problems:
 -None
 
-Next Week:
+## Next Week:
 -Make lists for Vee
 -Work on Frame correlation
 -Film with cameras
 
 
-### Erin Sullens
+# Erin Sullens
 ## Accomplishments
 * Didn't get very much done. We planned on meeting up to film new footage, but the weather was bad, so we are doing that on Monday. 
 
@@ -23,7 +23,7 @@ Next Week:
 * Take video footage
 * Frame correlation
 
-### John Miller
+# John Miller
 ## Accomplishments
 * Worked on application.
 * Made progress towards integrating video processing code
