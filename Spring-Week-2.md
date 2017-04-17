@@ -1,4 +1,4 @@
-### Erin Sullens
+# Erin Sullens
 ## Accomplishments
 * Finished 2nd poster draft
 * Took video footage and worked on frame correlation
@@ -9,7 +9,7 @@
 ## Plans for next week:
 * Finish frame correlation
 
-### Sam Schultz
+# Sam Schultz
 ## Accomplishments
 * Finished 2nd poster draft
 * Met with kevin and vee and figured out what we need for expo
@@ -21,7 +21,7 @@
 * Help with frame correlation
 * Work on displaying combined video in ViewMaster
 
-### John Miller
+# John Miller
 ## Accomplishments
 * Did second draft of poster
 * Made resource list for expo
