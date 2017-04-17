@@ -22,3 +22,15 @@ Next Week:
 ## Plans for next week:
 * Take video footage
 * Frame correlation
+
+### John Miller
+## Accomplishments
+* Worked on application.
+* Made progress towards integrating video processing code
+
+## Problems:
+* Ran into mac compatibility issues with ffmpeg commands Sam and Erin provided
+
+## Plans for next week:
+* Finish integrating side by side code
+* Work on user feedback while video is processing
