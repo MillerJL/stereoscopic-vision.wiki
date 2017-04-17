@@ -20,3 +20,17 @@
 ## Plans for next week:
 * Help with frame correlation
 * Work on displaying combined video in ViewMaster
+
+### John Miller
+## Accomplishments
+* Did second draft of poster
+* Made resource list for expo
+* Added progress bars to application
+* Integrated side by side video code into application
+
+## Problems:
+* None
+
+## Plans for next week:
+* Continue working on applicaiton
+* Need to get frame correlation code
