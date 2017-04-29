@@ -18,3 +18,13 @@
 ## Plans for next week:
 * Wait for frame correlation code and get it working in application
 * Finish testing Windows application compatibility
+
+# Sam Schultz
+## Accomplishments
+* None
+
+## Problems:
+* Had to work a lot this week and got slammed by other classes
+
+## Plans for next week:
+* Upload video to youtube
