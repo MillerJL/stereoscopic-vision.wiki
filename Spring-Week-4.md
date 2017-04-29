@@ -9,3 +9,17 @@
 ## Plans for next week:
 * Wired review
 * Take new footage for expo
+
+# Sam Schultz
+## Accomplishments
+* Finished putting code together. 
+* Finished poster
+* Changed Req document
+* Video plays on viewmaster via youtube
+
+## Problems:
+* No problems
+
+## Plans for next week:
+* Wired review
+* Upload new footage to youtube
