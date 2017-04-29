@@ -23,3 +23,12 @@
 ## Plans for next week:
 * Wired review
 * Upload new footage to youtube
+
+# John Miller
+## Accomplishments
+* Working on adding code to application
+
+## Problems:
+
+## Plans for next week:
+* Assignment
