@@ -14,3 +14,12 @@
 * For some reason, can't get app to work on my computer
 ## Next Week
 * Start preparing dialogue for expo
+
+# Sam
+## Accomplishments
+* Tested App
+* Met with Vee and Kevin
+## Problems
+* Wa very busy with work and other classes this week
+## Next Week
+* Need to verify that Blob data is not possible to get more precise via Garmin applications
