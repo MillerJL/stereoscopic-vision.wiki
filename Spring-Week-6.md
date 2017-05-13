@@ -17,3 +17,12 @@
 ## Next Week
 * Work on expo stuff
 * Write presentation stuff for possible IAB presentation.
+
+# John
+## Accomplishments
+* Finished my section for the progress report
+* Recorded my section and app demo for progress video
+## Problems
+* None
+## Next Week
+* Prep for expo
