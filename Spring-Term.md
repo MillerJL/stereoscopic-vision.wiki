@@ -7,3 +7,5 @@
 [Week 4](https://github.com/MillerJL/stereoscopic-vision/wiki/Spring-Week-4)<br />
 
 [Week 5](https://github.com/MillerJL/stereoscopic-vision/wiki/Spring-Week-5)<br />
+
+[Week 6](https://github.com/MillerJL/stereoscopic-vision/wiki/Spring-Week-6)<br />
