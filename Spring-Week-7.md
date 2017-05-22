@@ -10,3 +10,25 @@
 * If I were to do the whole project over again, I would tell myself that before choosing a technology, to do some actual testing with it, because that would have saved us a lot of time. 
 * During this project I learned a lot about video processing and working as a team to get a big project done. 
 * I think we delivered a good product to our client, though we are still making a few changes to it in order to improve usability. Depending on what we are able to do between now and the end of term, I think this project could still be worked on by future capstone students. Since the output video of our app is not anywhere near 360 degrees inside the VR headset, I think that another group could tackle that aspect of the project. 
+
+# John
+## Accomplishments
+* Expo
+## Problems
+* None
+## Next Week
+* Work on documents
+* Try to finish frame correlation
+## Extra notes:
+* If you were to redo the project from Fall term, what would you tell yourself?
+Work on everything sooner
+* What's the biggest skill you've learned?
+I got a lot better at javascript and managing a larger project
+* What skills do you see yourself using in the future?
+Programming, managing a larger project, working in a team
+* What did you like about the project, and what did you not?
+I didn't like that we were unable to get the frame correlation done before expo. I did like being able to pick my own technologies and learn about them. 
+* If you were the client for this project, would you be satisfied with the work done?
+Based on the requirements and what was possible I would be mostly satisfied, but would have some problems with the amount of work that got done.
+* If your project were to be continued next year, what do you think needs to be working on?
+More work with the FIT file, potentially utilizing gps data for integration with a stationary bike
