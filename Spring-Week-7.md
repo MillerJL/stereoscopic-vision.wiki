@@ -32,3 +32,25 @@ I didn't like that we were unable to get the frame correlation done before expo.
 Based on the requirements and what was possible I would be mostly satisfied, but would have some problems with the amount of work that got done.
 * If your project were to be continued next year, what do you think needs to be working on?
 More work with the FIT file, potentially utilizing gps data for integration with a stationary bike
+
+
+# Sam
+## Accomplishments
+* Expo is over!
+## Problems
+* None
+## Next Week
+* Work on documents
+## Extra notes:
+* If you were to redo the project from Fall term, what would you tell yourself?
+I would attempt to perform better research up front with the end application of the app in mind.
+* What's the biggest skill you've learned?
+I have learned how to use openCV and FFMPEG as well as documenting the process of a project.
+* What skills do you see yourself using in the future?
+Applying the programming and documentation skills we learned.
+* What did you like about the project, and what did you not?
+I liked the whole process of the project. It might have been a bit more interesting with a broader purpose for the app. 
+* If you were the client for this project, would you be satisfied with the work done?
+We were able to complete the requirements we intended to, however some of the methods are a bit gimmicky and could be improved. Overall the project was a success though and we were able to meet the requirements.
+* If your project were to be continued next year, what do you think needs to be working on?
+The project could be expanded to a broader science application and depth analysis could be performed using the two cameras and could possibly be applied to a computer vision problem instead of a VR problem.
